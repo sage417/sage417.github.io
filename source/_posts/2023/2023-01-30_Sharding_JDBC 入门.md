@@ -275,7 +275,7 @@ SELECT * FROM t_order_1 o JOIN t_order_item_1 i ON o.order_id=i.order_id
 
  
 
-**那** Sharding-JDBC **又是如何拓展这些接口的呢？**想知道答案我们就的从源码入手了，下边我们以 JDBC API  中的 DataSource 为例看看它是如何被重写扩展的。
+**那** Sharding-JDBC **又是如何拓展这些接口的呢**？想知道答案我们就的从源码入手了，下边我们以 JDBC API  中的 DataSource 为例看看它是如何被重写扩展的。
 
  
 
